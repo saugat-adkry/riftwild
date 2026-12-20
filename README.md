@@ -27,6 +27,7 @@ For a challenge, explore the caves for vaults, survive waves of monsters or choo
 | Tab · Hold B | Spellbook and quick selection |
 | C / V · Wheel | Change staff and cycle spells |
 | E / Z · Q | Raise or lower the stack and fuse spells |
+| H · T | Launch collected matter with Blue or dismiss spectral armor |
 | Esc | Pause and change settings |
 
 Exploration saves stay in the browser you played in. The game includes flashing effects and camera shake.
