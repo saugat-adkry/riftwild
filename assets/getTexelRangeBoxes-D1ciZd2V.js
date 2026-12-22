@@ -1,4 +1,4 @@
-import{B as e,G as t,T as n}from"./ui-DMojDBHo.js";import{d as r}from"./defaultFilter.vert-B_1qy3QX.js";import{o as i}from"./index-BxyKAzNw.js";import{C as a}from"./RenderTargetSystem-B3cRJGkx.js";import{i as o,r as s}from"./CanvasPool-C62EqtIt.js";var c={name:`local-uniform-bit`,vertex:{header:`
+import{B as e,G as t,T as n}from"./ui-DcvOnTkF.js";import{d as r}from"./defaultFilter.vert-SL4kCzhF.js";import{o as i}from"./index-Dtj5voWB.js";import{C as a}from"./RenderTargetSystem-vlvXAeKz.js";import{i as o,r as s}from"./CanvasPool-DjL6NHr2.js";var c={name:`local-uniform-bit`,vertex:{header:`
 
             struct LocalUniforms {
                 uTransformMatrix:mat3x3<f32>,
