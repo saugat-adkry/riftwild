@@ -4,9 +4,36 @@
 
 **[Play in your browser](https://saugat-adkry.github.io/riftwild/)** · Desktop and mobile · No download
 
-[![Winged spectral armor in the Scorched Dunes](images/wings.jpg)](https://saugat-adkry.github.io/riftwild/)
+[![Red bursting trees apart in Lantern Meadows](images/red.jpg)](https://saugat-adkry.github.io/riftwild/)
 
-Carve a tunnel through a hillside, reverse gravity over a lake or turn a thunderstorm against a soaked enemy. Riftwild is a pixel-art platformer with destructible terrain, 89 spells and four modes.
+Choose four spells and an ultimate, then find your own way across Lantern Meadows to the Star Spire. Freeze the river, drop a log over it or blow a path through the cliff. The land remembers: small damage heals and big damage stays.
+
+| Watching for the way onward | On a phone |
+| --- | --- |
+| ![High ground with smoke and light at the edge of the screen](images/meadows.jpg) | ![The game with touch controls](images/phone.jpg) |
+
+**[Try every spell in the sandbox](https://saugat-adkry.github.io/riftwild/?sandbox)**: any spell in any slot, creatures and materials to put down, and combinations that set themselves up.
+
+| Computer | Phone | Action |
+|---|---|---|
+| WASD | Left thumb | Walk |
+| Mouse | Drag from a spell button | Aim |
+| Left click, right click, Q, E | Tap a spell | Cast. A tap aims at the nearest creature |
+| Hold, then let go | Hold, then let go | Charge Red or Falling Star |
+| R | Large button | Ultimate |
+| Space | Dodge | Dodge |
+| F | Tap the prompt | Talk, enter, take |
+| M or Esc | Map | Map, spells and settings |
+| T | Rest, on the map | Rest until night or morning |
+| B | Sandbox | Sandbox panel |
+
+## Riftwild Classic
+
+**[Play the side-view game](https://saugat-adkry.github.io/riftwild/classic.html)**
+
+[![Winged spectral armor in the Scorched Dunes](images/wings.jpg)](https://saugat-adkry.github.io/riftwild/classic.html)
+
+Carve a tunnel through a hillside, reverse gravity over a lake or turn a thunderstorm against a soaked enemy. Riftwild Classic is a pixel-art platformer with destructible terrain, 89 spells and four modes.
 
 [Browse the spell guide](https://saugat-adkry.github.io/riftwild/guide.html) for elemental reactions, cave variants and fusions.
 
@@ -20,7 +47,7 @@ Carve a tunnel through a hillside, reverse gravity over a lake or turn a thunder
 | **Fusing Blue and Red** | **Choosing a spell** |
 | ![A spatial blast crossing the forest](images/magic.jpg) | ![The spellbook with Water Cannon selected](images/book.jpg) |
 
-## Try this first
+### Try this first
 
 Open **Sandbox**, press **Tab**, search for **Water Cannon** and equip it. Hold the left mouse button to turn a trickle into a stream that can cut through soil. Try **Gravity Reversal** over the pool you make.
 
