@@ -4,6 +4,24 @@
 
 **[Play in your browser](https://saugat-adkry.github.io/riftwild/)** · Desktop and mobile · No download
 
+[![A molten pyramid coming down on a wave of beasts in the Rift](images/rift.jpg)](https://saugat-adkry.github.io/riftwild/)
+
+## The Rift
+
+Step through a portal with one spell. It casts itself, and the waves do the rest: take an upgrade at every level, mix elements into your spells and fuse two of them into something far worse. Five grounds, five lords, seven heroes, 11 fusions and 35 achievements.
+
+| A lord at the end of the night | Seven heroes |
+| --- | --- |
+| ![The Hollow Eye sweeping a beam across the court](images/lord.jpg) | ![The hero page of the menu](images/heroes.jpg) |
+
+| Computer | Phone | Action |
+|---|---|---|
+| WASD | Left thumb | Walk. Spells cast themselves |
+| Space, E, R | Buttons on the right | Dodge, skill, ultimate |
+| 1 to 4 | Tap a card | Take an upgrade |
+
+## The adventure
+
 [![Red bursting trees apart in Lantern Meadows](images/red.jpg)](https://saugat-adkry.github.io/riftwild/)
 
 Choose four spells and an ultimate, then find your own way across Lantern Meadows to the Star Spire. Freeze the river, drop a log over it or blow a path through the cliff. The land remembers: small damage heals and big damage stays.
